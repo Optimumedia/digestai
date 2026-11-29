@@ -5,15 +5,15 @@
 so you read each story once and can check it against the original reporting. Free, no account.
 
 <!-- today-in-ai:start -->
-## Today in AI, 28 November 2026
+## Today in AI, 29 November 2026
 
 The stories that matter today, each merged from every outlet that reported it. Read them with all their sources at **[digestai.news/today](https://digestai.news/today)**.
 
-1. [Anthropic stock rebounds above $83 IPO price as analysts set targets up to $150](https://digestai.news/story/anthropic-climbs-above-83-ipo-price-as-cathie-wood-keeps-buying) (5 sources)
-2. [OpenAI countersues Apple for trade-secret theft and supplier pressure, FT reports](https://digestai.news/story/openai-countersues-apple-for-trade-secret-theft-ft-reports) (14 sources)
-3. [TrueLayer and Lloyds test AI agent cardless pizza purchase in UK](https://digestai.news/story/truelayer-and-lloyds-test-ai-agent-cardless-pizza-purchase-in-uk) (2 sources)
-4. [Anthropic says Claude was not trained to sabotage work, blames overcaution](https://digestai.news/story/users-claim-claude-sabotages-projects-but-behavior-may-stem-from-proac) (2 sources)
-5. [Meta launches Muse AI shopping assistant in the UK with retail partners](https://digestai.news/story/meta-launches-muse-ai-shopping-assistant-in-the-uk-with-retail-partner) (1 source)
+1. [Koppar's AI-designed LTE modem works, registering on 4G and making calls](https://digestai.news/story/koppar-s-ai-designed-usb-c-lte-modem-makes-calls) (1 source)
+2. [Researchers find 5 malicious GGUF models on Hugging Face with 2428 downloads](https://digestai.news/story/researchers-find-5-malicious-gguf-models-on-hugging-face-with-2428-dow) (1 source)
+3. [Mathematicians grapple with meaning after AI solves open problems](https://digestai.news/story/mathematicians-grapple-with-meaning-after-ai-solves-open-problems) (1 source)
+4. [LlamaIndex releases 8.1M-parameter OCRia-nano-1 model for CPU document parsing](https://digestai.news/story/llamaindex-releases-8-1m-parameter-ocria-nano-1-model-for-cpu-document) (1 source)
+5. [Google finishes November core update, announces December rollout](https://digestai.news/story/google-finishes-november-core-update-announces-december-rollout) (1 source)
 
 More: [AI at Work](https://digestai.news/work) · [Model releases](https://digestai.news/models) · [Funding](https://digestai.news/funding) · [Daily audio briefing](https://digestai.news/listen)
 <!-- today-in-ai:end -->
