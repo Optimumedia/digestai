@@ -5,15 +5,15 @@
 so you read each story once and can check it against the original reporting. Free, no account.
 
 <!-- today-in-ai:start -->
-## Today in AI, 29 November 2026
+## Today in AI, 30 November 2026
 
 The stories that matter today, each merged from every outlet that reported it. Read them with all their sources at **[digestai.news/today](https://digestai.news/today)**.
 
-1. [Koppar's AI-designed LTE modem works, registering on 4G and making calls](https://digestai.news/story/koppar-s-ai-designed-usb-c-lte-modem-makes-calls) (1 source)
-2. [Researchers find 5 malicious GGUF models on Hugging Face with 2428 downloads](https://digestai.news/story/researchers-find-5-malicious-gguf-models-on-hugging-face-with-2428-dow) (1 source)
-3. [Mathematicians grapple with meaning after AI solves open problems](https://digestai.news/story/mathematicians-grapple-with-meaning-after-ai-solves-open-problems) (1 source)
-4. [LlamaIndex releases 8.1M-parameter OCRia-nano-1 model for CPU document parsing](https://digestai.news/story/llamaindex-releases-8-1m-parameter-ocria-nano-1-model-for-cpu-document) (1 source)
-5. [Google finishes November core update, announces December rollout](https://digestai.news/story/google-finishes-november-core-update-announces-december-rollout) (1 source)
+1. [AI buildout squeezes consumer GPU supply, raising prices in 2026](https://digestai.news/story/ai-buildout-squeezes-consumer-gpu-supply-raising-prices-in-2026) (2 sources)
+2. [Nasdaq secures SpaceX and Anthropic listings in record 2026 tech IPOs](https://digestai.news/story/nasdaq-secures-spacex-and-anthropic-listings-in-record-2026-tech-ipos) (2 sources)
+3. [MIT study finds AI can hurt human decisions if trust is miscalibrated](https://digestai.news/story/mit-study-finds-ai-can-hurt-human-decisions-if-trust-is-miscalibrated) (2 sources)
+4. [US prosecutors charge $974 million in diverted Nvidia chips and servers across four cases](https://digestai.news/story/us-prosecutors-charge-974-million-in-diverted-nvidia-chips-and-servers) (1 source)
+5. [Adobe makes CX Enterprise Coworker available in Microsoft Copilot](https://digestai.news/story/adobe-makes-cx-enterprise-coworker-available-in-microsoft-copilot) (1 source)
 
 More: [AI at Work](https://digestai.news/work) · [Model releases](https://digestai.news/models) · [Funding](https://digestai.news/funding) · [Daily audio briefing](https://digestai.news/listen)
 <!-- today-in-ai:end -->
