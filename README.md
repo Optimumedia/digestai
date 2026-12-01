@@ -5,15 +5,15 @@
 so you read each story once and can check it against the original reporting. Free, no account.
 
 <!-- today-in-ai:start -->
-## Today in AI, 30 November 2026
+## Today in AI, 1 December 2026
 
 The stories that matter today, each merged from every outlet that reported it. Read them with all their sources at **[digestai.news/today](https://digestai.news/today)**.
 
-1. [AI buildout squeezes consumer GPU supply, raising prices in 2026](https://digestai.news/story/ai-buildout-squeezes-consumer-gpu-supply-raising-prices-in-2026) (2 sources)
-2. [Nasdaq secures SpaceX and Anthropic listings in record 2026 tech IPOs](https://digestai.news/story/nasdaq-secures-spacex-and-anthropic-listings-in-record-2026-tech-ipos) (2 sources)
-3. [MIT study finds AI can hurt human decisions if trust is miscalibrated](https://digestai.news/story/mit-study-finds-ai-can-hurt-human-decisions-if-trust-is-miscalibrated) (2 sources)
-4. [US prosecutors charge $974 million in diverted Nvidia chips and servers across four cases](https://digestai.news/story/us-prosecutors-charge-974-million-in-diverted-nvidia-chips-and-servers) (1 source)
-5. [Adobe makes CX Enterprise Coworker available in Microsoft Copilot](https://digestai.news/story/adobe-makes-cx-enterprise-coworker-available-in-microsoft-copilot) (1 source)
+1. [SpaceXSI renames Cursor to Grok Build, launches rewritten Agents Window](https://digestai.news/story/spacexsi-rebrands-cursor-as-grok-build-adds-tui) (4 sources)
+2. [Anthropic delays next AI model training by six weeks and proposes five regulatory principles](https://digestai.news/story/anthropic-pauses-ai-releases-shifts-staff-to-safety) (16 sources)
+3. [Anthropic reports AI model found theoretical flaw in post-quantum encryption standards](https://digestai.news/story/anthropic-develops-algorithm-that-breaks-ml-kem-post-quantum-encryptio) (9 sources)
+4. [Nvidia and partners deploy over 200,000 GPUs in Israel by 2030](https://digestai.news/story/nvidia-expands-ai-infrastructure-in-israel-with-200-000-chips-by-2030) (5 sources)
+5. [Salesforce and AWS launch AI plugins for Quick, Slack and Tableau](https://digestai.news/story/salesforce-and-aws-launch-ai-plugins-for-quick-slack-and-tableau) (2 sources)
 
 More: [AI at Work](https://digestai.news/work) · [Model releases](https://digestai.news/models) · [Funding](https://digestai.news/funding) · [Daily audio briefing](https://digestai.news/listen)
 <!-- today-in-ai:end -->
