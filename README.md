@@ -5,15 +5,15 @@
 so you read each story once and can check it against the original reporting. Free, no account.
 
 <!-- today-in-ai:start -->
-## Today in AI, 1 December 2026
+## Today in AI, 2 December 2026
 
 The stories that matter today, each merged from every outlet that reported it. Read them with all their sources at **[digestai.news/today](https://digestai.news/today)**.
 
-1. [SpaceXSI renames Cursor to Grok Build, launches rewritten Agents Window](https://digestai.news/story/spacexsi-rebrands-cursor-as-grok-build-adds-tui) (4 sources)
-2. [Anthropic delays next AI model training by six weeks and proposes five regulatory principles](https://digestai.news/story/anthropic-pauses-ai-releases-shifts-staff-to-safety) (16 sources)
-3. [Anthropic reports AI model found theoretical flaw in post-quantum encryption standards](https://digestai.news/story/anthropic-develops-algorithm-that-breaks-ml-kem-post-quantum-encryptio) (9 sources)
-4. [Nvidia and partners deploy over 200,000 GPUs in Israel by 2030](https://digestai.news/story/nvidia-expands-ai-infrastructure-in-israel-with-200-000-chips-by-2030) (5 sources)
-5. [Salesforce and AWS launch AI plugins for Quick, Slack and Tableau](https://digestai.news/story/salesforce-and-aws-launch-ai-plugins-for-quick-slack-and-tableau) (2 sources)
+1. [Amazon releases Ergo open-weight model with $20M reseller restriction](https://digestai.news/story/amazon-claims-ergo-is-most-capable-open-weight-ai) (7 sources)
+2. [OpenAI’s GPT-6.2 Astra solves UK’s toughest cyber-test in 5 hours, costing $50](https://digestai.news/story/openais-gpt-6-2-astra-and-gpt-6-astra-complete-zero-energy-cyber-test) (3 sources)
+3. [Nvidia announces Vera Rubin supercomputer for orbit, to launch 2027](https://digestai.news/story/nvidia-announces-vera-rubin-supercomputer-for-orbit-to-launch-2027) (3 sources)
+4. [Google adds AI Overview and AI Mode clicks to Search Console](https://digestai.news/story/google-adds-ai-overview-and-ai-mode-clicks-to-search-console) (4 sources)
+5. [Google merges preferred sources and discover follows into favorites](https://digestai.news/story/google-merges-preferred-sources-and-discover-follows-into-favorites) (4 sources)
 
 More: [AI at Work](https://digestai.news/work) · [Model releases](https://digestai.news/models) · [Funding](https://digestai.news/funding) · [Daily audio briefing](https://digestai.news/listen)
 <!-- today-in-ai:end -->
