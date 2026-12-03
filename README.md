@@ -5,15 +5,15 @@
 so you read each story once and can check it against the original reporting. Free, no account.
 
 <!-- today-in-ai:start -->
-## Today in AI, 2 December 2026
+## Today in AI, 3 December 2026
 
 The stories that matter today, each merged from every outlet that reported it. Read them with all their sources at **[digestai.news/today](https://digestai.news/today)**.
 
-1. [Amazon releases Ergo open-weight model with $20M reseller restriction](https://digestai.news/story/amazon-claims-ergo-is-most-capable-open-weight-ai) (7 sources)
-2. [OpenAI’s GPT-6.2 Astra solves UK’s toughest cyber-test in 5 hours, costing $50](https://digestai.news/story/openais-gpt-6-2-astra-and-gpt-6-astra-complete-zero-energy-cyber-test) (3 sources)
-3. [Nvidia announces Vera Rubin supercomputer for orbit, to launch 2027](https://digestai.news/story/nvidia-announces-vera-rubin-supercomputer-for-orbit-to-launch-2027) (3 sources)
-4. [Google adds AI Overview and AI Mode clicks to Search Console](https://digestai.news/story/google-adds-ai-overview-and-ai-mode-clicks-to-search-console) (4 sources)
-5. [Google merges preferred sources and discover follows into favorites](https://digestai.news/story/google-merges-preferred-sources-and-discover-follows-into-favorites) (4 sources)
+1. [Sanders urges Congress to pause AI development as national emergency](https://digestai.news/story/sanders-declares-ai-national-emergency) (5 sources)
+2. [Google launches Gemini 4 Live, faster than Gemini 3.8 Live](https://digestai.news/story/google-launches-gemini-4-live-faster-than-gemini-3-8-live) (15 sources)
+3. [Salesforce and OpenAI launch ChatGPTforce to integrate CRM into ChatGPT](https://digestai.news/story/salesforce-and-openai-launch-chatgptforce-to-integrate-crm-into-chatgp) (5 sources)
+4. [Ai2 releases MolmoWeb 2 with open weights for visual web agents](https://digestai.news/story/ai2-releases-molmoweb-2-with-open-training-recipe-for-web-agents) (3 sources)
+5. [Adobe reports AI referrals raise U.S. retail revenue per visit by 103% on Cyber Monday 2026](https://digestai.news/story/adobe-reports-ai-referrals-raise-u-s-retail-revenue-per-visit-by-103-o) (1 source)
 
 More: [AI at Work](https://digestai.news/work) · [Model releases](https://digestai.news/models) · [Funding](https://digestai.news/funding) · [Daily audio briefing](https://digestai.news/listen)
 <!-- today-in-ai:end -->
