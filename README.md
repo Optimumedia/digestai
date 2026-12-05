@@ -5,15 +5,15 @@
 so you read each story once and can check it against the original reporting. Free, no account.
 
 <!-- today-in-ai:start -->
-## Today in AI, 4 December 2026
+## Today in AI, 5 December 2026
 
 The stories that matter today, each merged from every outlet that reported it. Read them with all their sources at **[digestai.news/today](https://digestai.news/today)**.
 
-1. [MiniMax releases M4 open-weight multimodal MoE model with 1M-token context](https://digestai.news/story/minimax-releases-m4-open-weight-model-with-2-74t-parameters) (3 sources)
-2. [SoftBank stock loses 15% gain as OpenAI sales stall, valuation doubts rise](https://digestai.news/story/softbank-stock-loses-15-gain-as-openai-sales-stall-valuation-doubts-ri) (2 sources)
-3. [Cognition raises over $3B at $78B valuation, revenue jumps to $1.4B+](https://digestai.news/story/cognition-raised-3b-at-a-78b-valuation-up-from-26b-in-may-and-48b-in-s) (3 sources)
-4. [Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit](https://digestai.news/story/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-claude-ai) (2 sources)
-5. [Retailers launch AI shopping assistants to regain purchase funnel control](https://digestai.news/story/retailers-launch-ai-shopping-assistants-to-regain-purchase-funnel-cont) (1 source)
+1. [TSMC breaks ground on third Arizona fab as Apple, AMD mark chip milestones](https://digestai.news/story/tsmc-breaks-ground-on-next-phase-of-265-billion-arizona-chip-campus) (2 sources)
+2. [YouTube excludes fully AI-generated tracks from subscription payouts](https://digestai.news/story/youtube-excludes-fully-ai-generated-tracks-from-subscription-payouts) (2 sources)
+3. [Holiday Shoppers let AI research but review purchase themselves, survey shows](https://digestai.news/story/three-quarters-of-americans-say-ai-content-reduces-online-trust-quad-s) (2 sources)
+4. [OpenAI memo reportedly prioritizes revenue over user growth ahead of IPO](https://digestai.news/story/openai-tells-staff-to-lean-into-pressures-as-it-prepares-for-2027-ipo) (4 sources)
+5. [Meta details long memory search modeling for ads recommendations](https://digestai.news/story/meta-details-long-memory-search-modeling-for-ads-recommendations) (1 source)
 
 More: [AI at Work](https://digestai.news/work) · [Model releases](https://digestai.news/models) · [Funding](https://digestai.news/funding) · [Daily audio briefing](https://digestai.news/listen)
 <!-- today-in-ai:end -->
