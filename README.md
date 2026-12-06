@@ -5,15 +5,15 @@
 so you read each story once and can check it against the original reporting. Free, no account.
 
 <!-- today-in-ai:start -->
-## Today in AI, 5 December 2026
+## Today in AI, 6 December 2026
 
 The stories that matter today, each merged from every outlet that reported it. Read them with all their sources at **[digestai.news/today](https://digestai.news/today)**.
 
-1. [TSMC breaks ground on third Arizona fab as Apple, AMD mark chip milestones](https://digestai.news/story/tsmc-breaks-ground-on-next-phase-of-265-billion-arizona-chip-campus) (2 sources)
-2. [YouTube excludes fully AI-generated tracks from subscription payouts](https://digestai.news/story/youtube-excludes-fully-ai-generated-tracks-from-subscription-payouts) (2 sources)
-3. [Holiday Shoppers let AI research but review purchase themselves, survey shows](https://digestai.news/story/three-quarters-of-americans-say-ai-content-reduces-online-trust-quad-s) (2 sources)
-4. [OpenAI memo reportedly prioritizes revenue over user growth ahead of IPO](https://digestai.news/story/openai-tells-staff-to-lean-into-pressures-as-it-prepares-for-2027-ipo) (4 sources)
-5. [Meta details long memory search modeling for ads recommendations](https://digestai.news/story/meta-details-long-memory-search-modeling-for-ads-recommendations) (1 source)
+1. [Canada says AI cyberattack hit nexcol trade portal affecting 4,600 users](https://digestai.news/story/canada-says-ai-cyberattack-hit-nexcol-trade-portal-affecting-4-600-use) (1 source)
+2. [Developer tests Claude using a $100 Ryze Tello drone in a proof of concept](https://digestai.news/story/developer-tests-claude-using-a-100-ryze-tello-drone-in-a-proof-of-conc) (1 source)
+3. [Amazon releases Chronos-3, a 1.5B time series model steered by text](https://digestai.news/story/amazon-releases-chronos-3-a-1-5b-time-series-model-steered-by-text) (1 source)
+4. [Chinese AI developers reportedly target Google's Gemini 4 for distillation](https://digestai.news/story/chinese-ai-developers-reportedly-target-google-s-gemini-4-for-distilla) (1 source)
+5. [Claude connects to Gmail, Drive, Notion, Canva, and Asana on Android](https://digestai.news/story/claude-connects-to-gmail-drive-notion-canva-and-asana-on-android) (1 source)
 
 More: [AI at Work](https://digestai.news/work) · [Model releases](https://digestai.news/models) · [Funding](https://digestai.news/funding) · [Daily audio briefing](https://digestai.news/listen)
 <!-- today-in-ai:end -->
