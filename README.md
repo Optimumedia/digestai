@@ -5,15 +5,15 @@
 so you read each story once and can check it against the original reporting. Free, no account.
 
 <!-- today-in-ai:start -->
-## Today in AI, 6 December 2026
+## Today in AI, 7 December 2026
 
 The stories that matter today, each merged from every outlet that reported it. Read them with all their sources at **[digestai.news/today](https://digestai.news/today)**.
 
-1. [Canada says AI cyberattack hit nexcol trade portal affecting 4,600 users](https://digestai.news/story/canada-says-ai-cyberattack-hit-nexcol-trade-portal-affecting-4-600-use) (1 source)
-2. [Developer tests Claude using a $100 Ryze Tello drone in a proof of concept](https://digestai.news/story/developer-tests-claude-using-a-100-ryze-tello-drone-in-a-proof-of-conc) (1 source)
-3. [Amazon releases Chronos-3, a 1.5B time series model steered by text](https://digestai.news/story/amazon-releases-chronos-3-a-1-5b-time-series-model-steered-by-text) (1 source)
-4. [Chinese AI developers reportedly target Google's Gemini 4 for distillation](https://digestai.news/story/chinese-ai-developers-reportedly-target-google-s-gemini-4-for-distilla) (1 source)
-5. [Claude connects to Gmail, Drive, Notion, Canva, and Asana on Android](https://digestai.news/story/claude-connects-to-gmail-drive-notion-canva-and-asana-on-android) (1 source)
+1. [NSA is reportedly weighing security clearances for AI cryptography research](https://digestai.news/story/nsa-is-reportedly-weighing-security-clearances-for-ai-cryptography-res) (2 sources)
+2. [Attorney General Blanche says no evidence Nvidia committed crimes, but export investigations continue](https://digestai.news/story/sen-kennedy-says-china-is-using-nvidia-chips-to-build-weapons) (9 sources)
+3. [Apple is reportedly weighing an App Store for AI agents](https://digestai.news/story/apple-is-reportedly-weighing-an-app-store-for-ai-agents) (2 sources)
+4. [Anthropic CEO Amodei calls for global, verifiable AI pause, including China](https://digestai.news/story/anthropic-ceo-amodei-calls-for-global-verifiable-ai-pause-including-ch) (2 sources)
+5. [Meta's Muse creates Blooket quiz for vocabulary practice](https://digestai.news/story/meta-s-muse-creates-blooket-quiz-for-vocabulary-practice) (1 source)
 
 More: [AI at Work](https://digestai.news/work) · [Model releases](https://digestai.news/models) · [Funding](https://digestai.news/funding) · [Daily audio briefing](https://digestai.news/listen)
 <!-- today-in-ai:end -->
