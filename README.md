@@ -5,15 +5,15 @@
 so you read each story once and can check it against the original reporting. Free, no account.
 
 <!-- today-in-ai:start -->
-## Today in AI, 7 December 2026
+## Today in AI, 8 December 2026
 
 The stories that matter today, each merged from every outlet that reported it. Read them with all their sources at **[digestai.news/today](https://digestai.news/today)**.
 
-1. [NSA is reportedly weighing security clearances for AI cryptography research](https://digestai.news/story/nsa-is-reportedly-weighing-security-clearances-for-ai-cryptography-res) (2 sources)
-2. [Attorney General Blanche says no evidence Nvidia committed crimes, but export investigations continue](https://digestai.news/story/sen-kennedy-says-china-is-using-nvidia-chips-to-build-weapons) (9 sources)
-3. [Apple is reportedly weighing an App Store for AI agents](https://digestai.news/story/apple-is-reportedly-weighing-an-app-store-for-ai-agents) (2 sources)
-4. [Anthropic CEO Amodei calls for global, verifiable AI pause, including China](https://digestai.news/story/anthropic-ceo-amodei-calls-for-global-verifiable-ai-pause-including-ch) (2 sources)
-5. [Meta's Muse creates Blooket quiz for vocabulary practice](https://digestai.news/story/meta-s-muse-creates-blooket-quiz-for-vocabulary-practice) (1 source)
+1. [Microsoft urges Congress to pass AI safety laws in H1 2027](https://digestai.news/story/microsoft-proposes-five-measures-to-regulate-ai-development) (3 sources)
+2. [Nvidia, OpenAI, Microsoft reportedly form AI agent data consortium](https://digestai.news/story/nvidia-openai-microsoft-and-notion-form-a-new-consortium-to-expand-sup) (7 sources)
+3. [GitHub reports actions disruption and recovery in December 2026](https://digestai.news/story/github-reports-actions-disruption-and-recovery-in-december-2026) (1 source)
+4. [NYC schools block AI features in Google Search amid standoff with tech giant](https://digestai.news/story/nyc-schools-block-ai-features-in-google-search-amid-standoff-with-tech) (1 source)
+5. [Erase.com explains how to remove personal data from AI Overviews](https://digestai.news/story/erase-com-explains-how-to-remove-personal-data-from-ai-overviews) (1 source)
 
 More: [AI at Work](https://digestai.news/work) · [Model releases](https://digestai.news/models) · [Funding](https://digestai.news/funding) · [Daily audio briefing](https://digestai.news/listen)
 <!-- today-in-ai:end -->
