@@ -5,15 +5,15 @@
 so you read each story once and can check it against the original reporting. Free, no account.
 
 <!-- today-in-ai:start -->
-## Today in AI, 9 December 2026
+## Today in AI, 10 December 2026
 
 The stories that matter today, each merged from every outlet that reported it. Read them with all their sources at **[digestai.news/today](https://digestai.news/today)**.
 
 1. [Google releases Nano Banana 3 image model for enterprise use](https://digestai.news/story/google-releases-nano-banana-3-and-new-image-tools-in-gemini) (8 sources)
-2. [Usage Policy and cyber safeguards updated to ban cryptanalysis on Claude models](https://digestai.news/story/usage-policy-and-cyber-safeguards-updated-to-ban-cryptanalysis-on-clau) (4 sources)
-3. [Microsoft's Brad Smith warns AI agents may be slipping beyond human control](https://digestai.news/story/microsoft-s-brad-smith-warns-ai-agents-may-be-slipping-beyond-human-co) (2 sources)
-4. [Researcher finds $1.2M in Anthropic-linked donations to senators at Huang hearing](https://digestai.news/story/researcher-finds-1-2m-in-anthropic-linked-donations-to-senators-at-hua) (1 source)
-5. [Google pilots discovery ads in early AI search phase](https://digestai.news/story/google-pilots-discovery-ads-in-early-ai-search-phase) (1 source)
+2. [Anthropic announces Explore, a Claude artifacts app store](https://digestai.news/story/anthropic-announces-explore-a-claude-artifacts-app-store) (1 source)
+3. [Usage Policy and cyber safeguards updated to ban cryptanalysis on Claude models](https://digestai.news/story/usage-policy-and-cyber-safeguards-updated-to-ban-cryptanalysis-on-clau) (4 sources)
+4. [OpenAI reports median ChatGPT query uses 0.33 watt-hours and 0.002 milliliters of water](https://digestai.news/story/openai-reports-median-chatgpt-query-uses-0-33-watt-hours-and-0-002-mil) (1 source)
+5. [Google adds generative AI metrics to Search Console API](https://digestai.news/story/google-adds-generative-ai-metrics-to-search-console-api) (1 source)
 
 More: [AI at Work](https://digestai.news/work) · [Model releases](https://digestai.news/models) · [Funding](https://digestai.news/funding) · [Daily audio briefing](https://digestai.news/listen)
 <!-- today-in-ai:end -->
