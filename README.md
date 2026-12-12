@@ -5,15 +5,15 @@
 so you read each story once and can check it against the original reporting. Free, no account.
 
 <!-- today-in-ai:start -->
-## Today in AI, 11 December 2026
+## Today in AI, 12 December 2026
 
 The stories that matter today, each merged from every outlet that reported it. Read them with all their sources at **[digestai.news/today](https://digestai.news/today)**.
 
-1. [Anthropic announces Explore, a Claude artifacts app store](https://digestai.news/story/anthropic-announces-explore-a-claude-artifacts-app-store) (4 sources)
-2. [Google lets AI Ultra subscribers use Gemini 4 in third-party coding agents](https://digestai.news/story/google-lets-ai-ultra-subscribers-use-gemini-4-in-third-party-coding-ag) (2 sources)
-3. [OpenAI reports median ChatGPT query uses 0.33 watt-hours and 0.002 milliliters of water](https://digestai.news/story/openai-reports-median-chatgpt-query-uses-0-33-watt-hours-and-0-002-mil) (2 sources)
-4. [Gemini in Chrome adds reference files and auto-skill application](https://digestai.news/story/gemini-in-chrome-adds-reference-files-and-auto-skill-application) (1 source)
-5. [Stripe adds account provisioning, Atlas, and Treasury to Anthropic's Claude Duet](https://digestai.news/story/stripe-adds-account-provisioning-atlas-and-treasury-to-anthropic-s-cla) (1 source)
+1. [Google adds generative AI clicks to GA4 reports](https://digestai.news/story/google-adds-generative-ai-clicks-to-ga4-reports) (2 sources)
+2. [Gemini in Chrome adds reference files and auto-skill application](https://digestai.news/story/gemini-in-chrome-adds-reference-files-and-auto-skill-application) (4 sources)
+3. [Meta adds Muse integrations for Adobe, HubSpot, and other business tools](https://digestai.news/story/meta-adds-muse-integrations-for-adobe-hubspot-and-other-business-tools) (2 sources)
+4. [Google adds Gemini app plugins for students, teachers and professionals](https://digestai.news/story/google-adds-gemini-app-plugins-for-students-teachers-and-professionals) (1 source)
+5. [GitLab embeds hidden prompt instructions for AI agents on version 19.2+ instances](https://digestai.news/story/gitlab-embeds-hidden-prompt-instructions-for-ai-agents-on-version-19-2) (1 source)
 
 More: [AI at Work](https://digestai.news/work) · [Model releases](https://digestai.news/models) · [Funding](https://digestai.news/funding) · [Daily audio briefing](https://digestai.news/listen)
 <!-- today-in-ai:end -->
