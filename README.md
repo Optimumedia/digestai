@@ -5,15 +5,15 @@
 so you read each story once and can check it against the original reporting. Free, no account.
 
 <!-- today-in-ai:start -->
-## Today in AI, 12 December 2026
+## Today in AI, 13 December 2026
 
 The stories that matter today, each merged from every outlet that reported it. Read them with all their sources at **[digestai.news/today](https://digestai.news/today)**.
 
-1. [Google adds generative AI clicks to GA4 reports](https://digestai.news/story/google-adds-generative-ai-clicks-to-ga4-reports) (2 sources)
-2. [Gemini in Chrome adds reference files and auto-skill application](https://digestai.news/story/gemini-in-chrome-adds-reference-files-and-auto-skill-application) (4 sources)
-3. [Meta adds Muse integrations for Adobe, HubSpot, and other business tools](https://digestai.news/story/meta-adds-muse-integrations-for-adobe-hubspot-and-other-business-tools) (2 sources)
-4. [Google adds Gemini app plugins for students, teachers and professionals](https://digestai.news/story/google-adds-gemini-app-plugins-for-students-teachers-and-professionals) (1 source)
-5. [GitLab embeds hidden prompt instructions for AI agents on version 19.2+ instances](https://digestai.news/story/gitlab-embeds-hidden-prompt-instructions-for-ai-agents-on-version-19-2) (1 source)
+1. [Claude Ultra Plan now only 10x Pro](https://digestai.news/story/claude-ultra-plan-now-only-10x-pro) (1 source)
+2. [Anthropic and OpenAI limit model access, prompting cryptography researchers' concerns](https://digestai.news/story/cryptography-researchers-ask-anthropic-and-openai-to-lift-model-restri) (2 sources)
+3. [GPT-6.3 Astra matches 6.2 Astra's API rates at $8/1M input and $40/1M output tokens, with a 25% speed boost and 3x the usage for Plus, Pro, and Business users](https://digestai.news/story/openai-launches-gpt-6-3-astra-with-native-audio-and-video-skills) (3 sources)
+4. [Google adds generative AI clicks to GA4 reports](https://digestai.news/story/google-adds-generative-ai-clicks-to-ga4-reports) (2 sources)
+5. [Instinct launches Android app after WhatsApp removes its AI agent](https://digestai.news/story/instinct-launches-android-app-after-whatsapp-removes-its-ai-agent) (2 sources)
 
 More: [AI at Work](https://digestai.news/work) · [Model releases](https://digestai.news/models) · [Funding](https://digestai.news/funding) · [Daily audio briefing](https://digestai.news/listen)
 <!-- today-in-ai:end -->
