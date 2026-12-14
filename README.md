@@ -5,15 +5,15 @@
 so you read each story once and can check it against the original reporting. Free, no account.
 
 <!-- today-in-ai:start -->
-## Today in AI, 13 December 2026
+## Today in AI, 14 December 2026
 
 The stories that matter today, each merged from every outlet that reported it. Read them with all their sources at **[digestai.news/today](https://digestai.news/today)**.
 
 1. [Claude Ultra Plan now only 10x Pro](https://digestai.news/story/claude-ultra-plan-now-only-10x-pro) (1 source)
-2. [Anthropic and OpenAI limit model access, prompting cryptography researchers' concerns](https://digestai.news/story/cryptography-researchers-ask-anthropic-and-openai-to-lift-model-restri) (2 sources)
-3. [GPT-6.3 Astra matches 6.2 Astra's API rates at $8/1M input and $40/1M output tokens, with a 25% speed boost and 3x the usage for Plus, Pro, and Business users](https://digestai.news/story/openai-launches-gpt-6-3-astra-with-native-audio-and-video-skills) (3 sources)
-4. [Google adds generative AI clicks to GA4 reports](https://digestai.news/story/google-adds-generative-ai-clicks-to-ga4-reports) (2 sources)
-5. [Instinct launches Android app after WhatsApp removes its AI agent](https://digestai.news/story/instinct-launches-android-app-after-whatsapp-removes-its-ai-agent) (2 sources)
+2. [Google releases Gemini Transcribe Live 1 and Gemini Transcribe 1 audio models](https://digestai.news/story/google-releases-gemini-transcribe-live-1-and-gemini-transcribe-1-audio) (2 sources)
+3. [Leo Stehlik releases No Slop UI skill for Claude Code and Codex](https://digestai.news/story/leo-stehlik-releases-no-slop-ui-skill-for-claude-code-and-codex) (1 source)
+4. [Anthropic staff reportedly buying doomsday compounds after IPO](https://digestai.news/story/anthropic-staff-reportedly-buying-doomsday-compounds-after-ipo) (1 source)
+5. [Google reports december spam update rolled out in about a day](https://digestai.news/story/google-reports-december-spam-update-rolled-out-in-about-a-day) (1 source)
 
 More: [AI at Work](https://digestai.news/work) · [Model releases](https://digestai.news/models) · [Funding](https://digestai.news/funding) · [Daily audio briefing](https://digestai.news/listen)
 <!-- today-in-ai:end -->
