@@ -5,15 +5,15 @@
 so you read each story once and can check it against the original reporting. Free, no account.
 
 <!-- today-in-ai:start -->
-## Today in AI, 14 December 2026
+## Today in AI, 15 December 2026
 
 The stories that matter today, each merged from every outlet that reported it. Read them with all their sources at **[digestai.news/today](https://digestai.news/today)**.
 
-1. [Claude Ultra Plan now only 10x Pro](https://digestai.news/story/claude-ultra-plan-now-only-10x-pro) (1 source)
-2. [Google releases Gemini Transcribe Live 1 and Gemini Transcribe 1 audio models](https://digestai.news/story/google-releases-gemini-transcribe-live-1-and-gemini-transcribe-1-audio) (2 sources)
-3. [Leo Stehlik releases No Slop UI skill for Claude Code and Codex](https://digestai.news/story/leo-stehlik-releases-no-slop-ui-skill-for-claude-code-and-codex) (1 source)
-4. [Anthropic staff reportedly buying doomsday compounds after IPO](https://digestai.news/story/anthropic-staff-reportedly-buying-doomsday-compounds-after-ipo) (1 source)
-5. [Google reports december spam update rolled out in about a day](https://digestai.news/story/google-reports-december-spam-update-rolled-out-in-about-a-day) (1 source)
+1. [Anthropic says AI model found shortcut for post-quantum crypto standards](https://digestai.news/story/cryptography-researchers-ask-anthropic-and-openai-to-lift-model-restri) (5 sources)
+2. [OpenAI reportedly missed November revenue targets, WSJ says](https://digestai.news/story/openai-trails-q4-revenue-targets-business-product-down-42-amid-weak-gp) (3 sources)
+3. [Claude Ultra Plan now only 10x Pro](https://digestai.news/story/claude-ultra-plan-now-only-10x-pro) (1 source)
+4. [Anthropic raises automated AI research risk to uncertain after Model 7 threshold](https://digestai.news/story/anthropic-raises-risk-rating-for-ai-research-automation-to-uncertain) (7 sources)
+5. [GPT-6.3 Astra matches 6.2 Astra's API rates at $8/1M input and $40/1M output tokens, with a 25% speed boost and 3x the usage for Plus, Pro, and Business users](https://digestai.news/story/openai-launches-gpt-6-3-astra-with-native-audio-and-video-skills) (4 sources)
 
 More: [AI at Work](https://digestai.news/work) · [Model releases](https://digestai.news/models) · [Funding](https://digestai.news/funding) · [Daily audio briefing](https://digestai.news/listen)
 <!-- today-in-ai:end -->
