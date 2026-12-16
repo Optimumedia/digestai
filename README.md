@@ -5,15 +5,15 @@
 so you read each story once and can check it against the original reporting. Free, no account.
 
 <!-- today-in-ai:start -->
-## Today in AI, 15 December 2026
+## Today in AI, 16 December 2026
 
 The stories that matter today, each merged from every outlet that reported it. Read them with all their sources at **[digestai.news/today](https://digestai.news/today)**.
 
-1. [Anthropic says AI model found shortcut for post-quantum crypto standards](https://digestai.news/story/cryptography-researchers-ask-anthropic-and-openai-to-lift-model-restri) (5 sources)
-2. [OpenAI reportedly missed November revenue targets, WSJ says](https://digestai.news/story/openai-trails-q4-revenue-targets-business-product-down-42-amid-weak-gp) (3 sources)
-3. [Claude Ultra Plan now only 10x Pro](https://digestai.news/story/claude-ultra-plan-now-only-10x-pro) (1 source)
-4. [Anthropic raises automated AI research risk to uncertain after Model 7 threshold](https://digestai.news/story/anthropic-raises-risk-rating-for-ai-research-automation-to-uncertain) (7 sources)
-5. [GPT-6.3 Astra matches 6.2 Astra's API rates at $8/1M input and $40/1M output tokens, with a 25% speed boost and 3x the usage for Plus, Pro, and Business users](https://digestai.news/story/openai-launches-gpt-6-3-astra-with-native-audio-and-video-skills) (4 sources)
+1. [Google introduces Lyria 4 music generation model with editing capabilities](https://digestai.news/story/google-releases-lyria-4-music-ai-with-song-structure-planning-and-edit) (4 sources)
+2. [Salesforce in Claude Expands Skills](https://digestai.news/story/salesforce-in-claude-expands-skills) (2 sources)
+3. [Google updates AI video agent in Google Flow for Ultra subscribers](https://digestai.news/story/google-updates-ai-video-agent-in-google-flow-for-ultra-subscribers) (2 sources)
+4. [Google Ads adds four AI Max filters and tools this week](https://digestai.news/story/google-ads-adds-four-ai-max-filters-and-tools-this-week) (2 sources)
+5. [Google releases Gemini Decision 2 for faster, multimodal decision-making at no output cost](https://digestai.news/story/google-releases-gemini-decision-2-for-faster-multimodal-decision-makin) (2 sources)
 
 More: [AI at Work](https://digestai.news/work) · [Model releases](https://digestai.news/models) · [Funding](https://digestai.news/funding) · [Daily audio briefing](https://digestai.news/listen)
 <!-- today-in-ai:end -->
