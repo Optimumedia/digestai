@@ -5,15 +5,15 @@
 so you read each story once and can check it against the original reporting. Free, no account.
 
 <!-- today-in-ai:start -->
-## Today in AI, 16 December 2026
+## Today in AI, 17 December 2026
 
 The stories that matter today, each merged from every outlet that reported it. Read them with all their sources at **[digestai.news/today](https://digestai.news/today)**.
 
-1. [Google introduces Lyria 4 music generation model with editing capabilities](https://digestai.news/story/google-releases-lyria-4-music-ai-with-song-structure-planning-and-edit) (4 sources)
-2. [Salesforce in Claude Expands Skills](https://digestai.news/story/salesforce-in-claude-expands-skills) (2 sources)
-3. [Google updates AI video agent in Google Flow for Ultra subscribers](https://digestai.news/story/google-updates-ai-video-agent-in-google-flow-for-ultra-subscribers) (2 sources)
-4. [Google Ads adds four AI Max filters and tools this week](https://digestai.news/story/google-ads-adds-four-ai-max-filters-and-tools-this-week) (2 sources)
-5. [Google releases Gemini Decision 2 for faster, multimodal decision-making at no output cost](https://digestai.news/story/google-releases-gemini-decision-2-for-faster-multimodal-decision-makin) (2 sources)
+1. [Google will let schools switch off AI in Search after $1 billion FTC settlement](https://digestai.news/story/google-will-let-schools-switch-off-ai-in-search-after-1-billion-ftc-se) (14 sources)
+2. [Google introduces Gemini Titanium cybersecurity model for Fairwind Beacon tier](https://digestai.news/story/google-introduces-gemini-titanium-cybersecurity-model-for-fairwind-bea) (11 sources)
+3. [DeepSeek’s V4.1 Flash 1214 tops accounting benchmark at 87.1% for $0.0034 per task](https://digestai.news/story/new-deepseek-flash-beats-sonnet-5-5-and-gpt-6-astra-on-our-coding-benc) (2 sources)
+4. [Superheat unveils prototype AI water heater with two RTX 4090s](https://digestai.news/story/799-a-month-water-heater-uses-rtx-4090s-for-ai) (2 sources)
+5. [Google releases Gemini Live 1 and Gemini Live Duplex 1](https://digestai.news/story/google-releases-gemini-live-1-and-gemini-live-duplex-1) (4 sources)
 
 More: [AI at Work](https://digestai.news/work) · [Model releases](https://digestai.news/models) · [Funding](https://digestai.news/funding) · [Daily audio briefing](https://digestai.news/listen)
 <!-- today-in-ai:end -->
