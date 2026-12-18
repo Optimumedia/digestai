@@ -5,15 +5,15 @@
 so you read each story once and can check it against the original reporting. Free, no account.
 
 <!-- today-in-ai:start -->
-## Today in AI, 17 December 2026
+## Today in AI, 18 December 2026
 
 The stories that matter today, each merged from every outlet that reported it. Read them with all their sources at **[digestai.news/today](https://digestai.news/today)**.
 
-1. [Google will let schools switch off AI in Search after $1 billion FTC settlement](https://digestai.news/story/google-will-let-schools-switch-off-ai-in-search-after-1-billion-ftc-se) (14 sources)
-2. [Google introduces Gemini Titanium cybersecurity model for Fairwind Beacon tier](https://digestai.news/story/google-introduces-gemini-titanium-cybersecurity-model-for-fairwind-bea) (11 sources)
-3. [DeepSeek’s V4.1 Flash 1214 tops accounting benchmark at 87.1% for $0.0034 per task](https://digestai.news/story/new-deepseek-flash-beats-sonnet-5-5-and-gpt-6-astra-on-our-coding-benc) (2 sources)
-4. [Superheat unveils prototype AI water heater with two RTX 4090s](https://digestai.news/story/799-a-month-water-heater-uses-rtx-4090s-for-ai) (2 sources)
-5. [Google releases Gemini Live 1 and Gemini Live Duplex 1](https://digestai.news/story/google-releases-gemini-live-1-and-gemini-live-duplex-1) (4 sources)
+1. [Mistral AI releases Nano and Flash models with open weights and cyber defense focus](https://digestai.news/story/mistral-ai-releases-nano-and-flash-models-with-open-weights-and-cyber) (11 sources)
+2. [Thinking Machines Lab launches Inkling Interaction for real-time AI](https://digestai.news/story/thinking-machines-launches-free-us-preview-of-inkling-interaction-mode) (2 sources)
+3. [Anthropic adds quick write and live translation features to Claude desktop and mobile](https://digestai.news/story/anthropic-adds-quick-write-and-live-translation-features-to-claude-des) (7 sources)
+4. [Family sues xAI, Musk, SpaceX over Grok chatbot’s role in man’s suicide](https://digestai.news/story/spacexai-sued-over-grok-chatbot-that-allegedly-gave-suicide-instructio) (2 sources)
+5. [Lutnick testifies on Megaspeed delay as senators ask who knew what](https://digestai.news/story/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what) (13 sources)
 
 More: [AI at Work](https://digestai.news/work) · [Model releases](https://digestai.news/models) · [Funding](https://digestai.news/funding) · [Daily audio briefing](https://digestai.news/listen)
 <!-- today-in-ai:end -->
