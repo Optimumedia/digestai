@@ -5,15 +5,15 @@
 so you read each story once and can check it against the original reporting. Free, no account.
 
 <!-- today-in-ai:start -->
-## Today in AI, 18 December 2026
+## Today in AI, 19 December 2026
 
 The stories that matter today, each merged from every outlet that reported it. Read them with all their sources at **[digestai.news/today](https://digestai.news/today)**.
 
-1. [Mistral AI releases Nano and Flash models with open weights and cyber defense focus](https://digestai.news/story/mistral-ai-releases-nano-and-flash-models-with-open-weights-and-cyber) (11 sources)
-2. [Thinking Machines Lab launches Inkling Interaction for real-time AI](https://digestai.news/story/thinking-machines-launches-free-us-preview-of-inkling-interaction-mode) (2 sources)
-3. [Anthropic adds quick write and live translation features to Claude desktop and mobile](https://digestai.news/story/anthropic-adds-quick-write-and-live-translation-features-to-claude-des) (7 sources)
-4. [Family sues xAI, Musk, SpaceX over Grok chatbot’s role in man’s suicide](https://digestai.news/story/spacexai-sued-over-grok-chatbot-that-allegedly-gave-suicide-instructio) (2 sources)
-5. [Lutnick testifies on Megaspeed delay as senators ask who knew what](https://digestai.news/story/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what) (13 sources)
+1. [Google launches Gemini Helium AI model with lower coding costs and faster performance](https://digestai.news/story/google-launches-gemini-helium-with-1m-token-context-for-high-volume-ta) (9 sources)
+2. [Anthropic expands safeguards on Claude for AI research](https://digestai.news/story/anthropic-will-block-pretraining-research-requests-for-released-claude) (2 sources)
+3. [Anthropic releases Rattle, a verified Rust-like language for AI-era code](https://digestai.news/story/anthropic-releases-rattle-a-rust-like-language-for-verified-code) (2 sources)
+4. [Google DeepMind researcher Neel Nanda resigns, warning of 'AI Chernobyl'](https://digestai.news/story/google-deepmind-researcher-neel-nanda-resigns-warning-of-ai-chernobyl) (3 sources)
+5. [Meta launches Muse Video 2 and Muse Image 2 for content creation](https://digestai.news/story/meta-launches-muse-video-2-and-muse-image-2-for-content-creation) (1 source)
 
 More: [AI at Work](https://digestai.news/work) · [Model releases](https://digestai.news/models) · [Funding](https://digestai.news/funding) · [Daily audio briefing](https://digestai.news/listen)
 <!-- today-in-ai:end -->
