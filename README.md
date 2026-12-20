@@ -5,15 +5,15 @@
 so you read each story once and can check it against the original reporting. Free, no account.
 
 <!-- today-in-ai:start -->
-## Today in AI, 19 December 2026
+## Today in AI, 20 December 2026
 
 The stories that matter today, each merged from every outlet that reported it. Read them with all their sources at **[digestai.news/today](https://digestai.news/today)**.
 
-1. [Google launches Gemini Helium AI model with lower coding costs and faster performance](https://digestai.news/story/google-launches-gemini-helium-with-1m-token-context-for-high-volume-ta) (9 sources)
-2. [Anthropic expands safeguards on Claude for AI research](https://digestai.news/story/anthropic-will-block-pretraining-research-requests-for-released-claude) (2 sources)
-3. [Anthropic releases Rattle, a verified Rust-like language for AI-era code](https://digestai.news/story/anthropic-releases-rattle-a-rust-like-language-for-verified-code) (2 sources)
-4. [Google DeepMind researcher Neel Nanda resigns, warning of 'AI Chernobyl'](https://digestai.news/story/google-deepmind-researcher-neel-nanda-resigns-warning-of-ai-chernobyl) (3 sources)
-5. [Meta launches Muse Video 2 and Muse Image 2 for content creation](https://digestai.news/story/meta-launches-muse-video-2-and-muse-image-2-for-content-creation) (1 source)
+1. [Google releases SpannerCG to cut coding agent token usage by up to 50%](https://digestai.news/story/google-releases-spannercg-to-cut-coding-agent-token-usage-by-up-to-50) (1 source)
+2. [Manifold open-sources Chicane to defend sites against AI-powered attacks](https://digestai.news/story/manifold-open-sources-chicane-to-defend-sites-against-ai-powered-attac) (1 source)
+3. [OpenAI presents a proof of the Birch and Swinnerton-Dyer conjecture](https://digestai.news/story/openai-releases-model-generated-preprint-asserting-rank-case-of-bsd-co) (2 sources)
+4. [PixVerse V7 delivers 60‑second AI videos from one prompt](https://digestai.news/story/pixverse-v7-delivers-60second-ai-videos-from-one-prompt) (1 source)
+5. [Businesses and banks grapple with rise of AI bots making customer service calls](https://digestai.news/story/businesses-and-banks-grapple-with-rise-of-ai-bots-making-customer-serv) (1 source)
 
 More: [AI at Work](https://digestai.news/work) · [Model releases](https://digestai.news/models) · [Funding](https://digestai.news/funding) · [Daily audio briefing](https://digestai.news/listen)
 <!-- today-in-ai:end -->
