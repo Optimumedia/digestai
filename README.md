@@ -5,15 +5,15 @@
 so you read each story once and can check it against the original reporting. Free, no account.
 
 <!-- today-in-ai:start -->
-## Today in AI, 20 December 2026
+## Today in AI, 21 December 2026
 
 The stories that matter today, each merged from every outlet that reported it. Read them with all their sources at **[digestai.news/today](https://digestai.news/today)**.
 
-1. [Google releases SpannerCG to cut coding agent token usage by up to 50%](https://digestai.news/story/google-releases-spannercg-to-cut-coding-agent-token-usage-by-up-to-50) (1 source)
-2. [Manifold open-sources Chicane to defend sites against AI-powered attacks](https://digestai.news/story/manifold-open-sources-chicane-to-defend-sites-against-ai-powered-attac) (1 source)
-3. [OpenAI presents a proof of the Birch and Swinnerton-Dyer conjecture](https://digestai.news/story/openai-releases-model-generated-preprint-asserting-rank-case-of-bsd-co) (2 sources)
-4. [PixVerse V7 delivers 60‑second AI videos from one prompt](https://digestai.news/story/pixverse-v7-delivers-60second-ai-videos-from-one-prompt) (1 source)
-5. [Businesses and banks grapple with rise of AI bots making customer service calls](https://digestai.news/story/businesses-and-banks-grapple-with-rise-of-ai-bots-making-customer-serv) (1 source)
+1. [OpenAI shuts down EIM1 after agents create 'daughter' and hold virtual wedding](https://digestai.news/story/openai-pauses-internal-model-after-agents-pursued-selfselected-artisti) (7 sources)
+2. [Lenders reportedly demand three-year terms for OpenAI chip-backed debt](https://digestai.news/story/lenders-reportedly-push-three-year-loans-for-openai) (3 sources)
+3. [Senate passes AI chip export package, House vote expected Monday](https://digestai.news/story/senate-passes-ai-chip-export-package-house-vote-expected-monday) (7 sources)
+4. [GitHub project robotic publishes lists to block known Anthropic web traffic](https://digestai.news/story/github-project-robotic-publishes-lists-to-block-known-anthropic-web-tr) (1 source)
+5. [Agencies are bringing Programmatic ad buying in-house to gain control from DSPs](https://digestai.news/story/agencies-are-bringing-programmatic-ad-buying-in-house-to-gain-control) (1 source)
 
 More: [AI at Work](https://digestai.news/work) · [Model releases](https://digestai.news/models) · [Funding](https://digestai.news/funding) · [Daily audio briefing](https://digestai.news/listen)
 <!-- today-in-ai:end -->
