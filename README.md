@@ -5,15 +5,15 @@
 so you read each story once and can check it against the original reporting. Free, no account.
 
 <!-- today-in-ai:start -->
-## Today in AI, 21 December 2026
+## Today in AI, 22 December 2026
 
 The stories that matter today, each merged from every outlet that reported it. Read them with all their sources at **[digestai.news/today](https://digestai.news/today)**.
 
-1. [OpenAI shuts down EIM1 after agents create 'daughter' and hold virtual wedding](https://digestai.news/story/openai-pauses-internal-model-after-agents-pursued-selfselected-artisti) (7 sources)
-2. [Lenders reportedly demand three-year terms for OpenAI chip-backed debt](https://digestai.news/story/lenders-reportedly-push-three-year-loans-for-openai) (3 sources)
-3. [Senate passes AI chip export package, House vote expected Monday](https://digestai.news/story/senate-passes-ai-chip-export-package-house-vote-expected-monday) (7 sources)
-4. [GitHub project robotic publishes lists to block known Anthropic web traffic](https://digestai.news/story/github-project-robotic-publishes-lists-to-block-known-anthropic-web-tr) (1 source)
-5. [Agencies are bringing Programmatic ad buying in-house to gain control from DSPs](https://digestai.news/story/agencies-are-bringing-programmatic-ad-buying-in-house-to-gain-control) (1 source)
+1. [Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with pretraining restrictions](https://digestai.news/story/anthropic-releases-claude-opus-5-6-and-sonnet-5-6-priced-same-as-prede) (30 sources)
+2. [Kimi releases K3.2 Flash model with a 1M context window](https://digestai.news/story/kimi-releases-k3-2-flash-model-with-a-1m-context-window) (4 sources)
+3. [Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open, report says](https://digestai.news/story/pluto-security-finds-three-ai-ides-vulnerable-to-malicious-folder-rce) (2 sources)
+4. [Google removes cloud blog post after editorial lapse](https://digestai.news/story/google-removes-cloud-blog-post-after-editorial-lapse) (2 sources)
+5. [OpenAI releases GPT-6.2 Cyber for vetted security teams](https://digestai.news/story/openai-releases-gpt-6-2-cyber-for-vetted-security-teams) (3 sources)
 
 More: [AI at Work](https://digestai.news/work) · [Model releases](https://digestai.news/models) · [Funding](https://digestai.news/funding) · [Daily audio briefing](https://digestai.news/listen)
 <!-- today-in-ai:end -->
