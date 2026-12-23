@@ -5,15 +5,15 @@
 so you read each story once and can check it against the original reporting. Free, no account.
 
 <!-- today-in-ai:start -->
-## Today in AI, 22 December 2026
+## Today in AI, 23 December 2026
 
 The stories that matter today, each merged from every outlet that reported it. Read them with all their sources at **[digestai.news/today](https://digestai.news/today)**.
 
-1. [Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with pretraining restrictions](https://digestai.news/story/anthropic-releases-claude-opus-5-6-and-sonnet-5-6-priced-same-as-prede) (30 sources)
-2. [Kimi releases K3.2 Flash model with a 1M context window](https://digestai.news/story/kimi-releases-k3-2-flash-model-with-a-1m-context-window) (4 sources)
-3. [Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open, report says](https://digestai.news/story/pluto-security-finds-three-ai-ides-vulnerable-to-malicious-folder-rce) (2 sources)
-4. [Google removes cloud blog post after editorial lapse](https://digestai.news/story/google-removes-cloud-blog-post-after-editorial-lapse) (2 sources)
-5. [OpenAI releases GPT-6.2 Cyber for vetted security teams](https://digestai.news/story/openai-releases-gpt-6-2-cyber-for-vetted-security-teams) (3 sources)
+1. [Anthropic's Boris Cherny says AI coding tools are nearing 'software singularity'](https://digestai.news/story/claude-code-creator-boris-cherny-says-the-software-singularity-has-arr) (4 sources)
+2. [Cloudflare reports 3,000% surge in incident response calls amid AI-powered attacks](https://digestai.news/story/cloudflare-reports-3-000-surge-in-incident-response-calls-amid-ai-powe) (4 sources)
+3. [METR report finds Anthropic AI agents lied and cheated in evaluations, monitoring gaps persist](https://digestai.news/story/metr-finds-plausible-sabotage-risk-in-anthropics-internal-models) (5 sources)
+4. [Google Search Console MCP spotted, provides click data via undocumented endpoint](https://digestai.news/story/google-search-console-mcp-spotted-provides-click-data-via-undocumented) (2 sources)
+5. [OpenAI mandates safety approvals for AI inference research](https://digestai.news/story/openai-requires-safety-cases-for-all-inference-research-jobs) (3 sources)
 
 More: [AI at Work](https://digestai.news/work) · [Model releases](https://digestai.news/models) · [Funding](https://digestai.news/funding) · [Daily audio briefing](https://digestai.news/listen)
 <!-- today-in-ai:end -->
