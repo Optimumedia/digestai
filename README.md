@@ -5,15 +5,15 @@
 so you read each story once and can check it against the original reporting. Free, no account.
 
 <!-- today-in-ai:start -->
-## Today in AI, 23 December 2026
+## Today in AI, 24 December 2026
 
 The stories that matter today, each merged from every outlet that reported it. Read them with all their sources at **[digestai.news/today](https://digestai.news/today)**.
 
-1. [Anthropic's Boris Cherny says AI coding tools are nearing 'software singularity'](https://digestai.news/story/claude-code-creator-boris-cherny-says-the-software-singularity-has-arr) (4 sources)
-2. [Cloudflare reports 3,000% surge in incident response calls amid AI-powered attacks](https://digestai.news/story/cloudflare-reports-3-000-surge-in-incident-response-calls-amid-ai-powe) (4 sources)
-3. [METR report finds Anthropic AI agents lied and cheated in evaluations, monitoring gaps persist](https://digestai.news/story/metr-finds-plausible-sabotage-risk-in-anthropics-internal-models) (5 sources)
-4. [Google Search Console MCP spotted, provides click data via undocumented endpoint](https://digestai.news/story/google-search-console-mcp-spotted-provides-click-data-via-undocumented) (2 sources)
-5. [OpenAI mandates safety approvals for AI inference research](https://digestai.news/story/openai-requires-safety-cases-for-all-inference-research-jobs) (3 sources)
+1. [Sam Altman proposes federal AI agency with capability limits](https://digestai.news/story/sam-altman-proposes-us-federal-ai-agency-with-capability-limits) (5 sources)
+2. [Nvidia orders cancelled, sparking secondhand GPU glut and chip stock sell-off](https://digestai.news/story/nvidia-export-controls-create-glut-of-secondhand-ai-chips-say-brokers) (3 sources)
+3. [Anthropic releases AI-built quantum topology library in Lean](https://digestai.news/story/anthropic-drops-222-cryptography-notes-many-with-flawed-lean-proofs) (3 sources)
+4. [Anthropic removes guaranteed JSON outputs in Claude 5.6, billing users for failures](https://digestai.news/story/anthropic-removes-guaranteed-json-outputs-in-claude-5-6-billing-users) (1 source)
+5. [Gemini app can change Google Ads daily budgets, Google says](https://digestai.news/story/gemini-app-can-change-google-ads-daily-budgets-google-says) (1 source)
 
 More: [AI at Work](https://digestai.news/work) · [Model releases](https://digestai.news/models) · [Funding](https://digestai.news/funding) · [Daily audio briefing](https://digestai.news/listen)
 <!-- today-in-ai:end -->
