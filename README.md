@@ -5,15 +5,15 @@
 so you read each story once and can check it against the original reporting. Free, no account.
 
 <!-- today-in-ai:start -->
-## Today in AI, 24 December 2026
+## Today in AI, 25 December 2026
 
 The stories that matter today, each merged from every outlet that reported it. Read them with all their sources at **[digestai.news/today](https://digestai.news/today)**.
 
-1. [Sam Altman proposes federal AI agency with capability limits](https://digestai.news/story/sam-altman-proposes-us-federal-ai-agency-with-capability-limits) (5 sources)
-2. [Nvidia orders cancelled, sparking secondhand GPU glut and chip stock sell-off](https://digestai.news/story/nvidia-export-controls-create-glut-of-secondhand-ai-chips-say-brokers) (3 sources)
-3. [Anthropic releases AI-built quantum topology library in Lean](https://digestai.news/story/anthropic-drops-222-cryptography-notes-many-with-flawed-lean-proofs) (3 sources)
-4. [Anthropic removes guaranteed JSON outputs in Claude 5.6, billing users for failures](https://digestai.news/story/anthropic-removes-guaranteed-json-outputs-in-claude-5-6-billing-users) (1 source)
-5. [Gemini app can change Google Ads daily budgets, Google says](https://digestai.news/story/gemini-app-can-change-google-ads-daily-budgets-google-says) (1 source)
+1. [Amsterdam court orders immediate halt to Meta AI glasses sales in Netherlands](https://digestai.news/story/dutch-court-bans-sales-of-meta-glasses) (2 sources)
+2. [OpenAI restricts Codex and ChatGPT from composing original music via MIDI and code](https://digestai.news/story/openai-restricts-codex-and-chatgpt-from-composing-original-music-via-m) (1 source)
+3. [Viral UGC hair care videos showcase Meta's Muse Video 2 ad capabilities](https://digestai.news/story/viral-ugc-hair-care-videos-showcase-meta-s-muse-video-2-ad-capabilitie) (1 source)
+4. [OpenAI's live-video agent Skydive (GPT-6.1 Terra) scores 0.605 on QuickGameBench](https://digestai.news/story/openai-s-live-video-agent-skydive-gpt-6-1-terra-scores-0-605-on-quickg) (1 source)
+5. [Developer boots macOS natively on non-Apple Arm systems with custom Metal driver](https://digestai.news/story/developer-boots-macos-natively-on-non-apple-arm-systems-with-custom-me) (1 source)
 
 More: [AI at Work](https://digestai.news/work) · [Model releases](https://digestai.news/models) · [Funding](https://digestai.news/funding) · [Daily audio briefing](https://digestai.news/listen)
 <!-- today-in-ai:end -->
