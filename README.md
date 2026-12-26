@@ -5,15 +5,15 @@
 so you read each story once and can check it against the original reporting. Free, no account.
 
 <!-- today-in-ai:start -->
-## Today in AI, 25 December 2026
+## Today in AI, 26 December 2026
 
 The stories that matter today, each merged from every outlet that reported it. Read them with all their sources at **[digestai.news/today](https://digestai.news/today)**.
 
-1. [Amsterdam court orders immediate halt to Meta AI glasses sales in Netherlands](https://digestai.news/story/dutch-court-bans-sales-of-meta-glasses) (2 sources)
-2. [OpenAI restricts Codex and ChatGPT from composing original music via MIDI and code](https://digestai.news/story/openai-restricts-codex-and-chatgpt-from-composing-original-music-via-m) (1 source)
-3. [Viral UGC hair care videos showcase Meta's Muse Video 2 ad capabilities](https://digestai.news/story/viral-ugc-hair-care-videos-showcase-meta-s-muse-video-2-ad-capabilitie) (1 source)
-4. [OpenAI's live-video agent Skydive (GPT-6.1 Terra) scores 0.605 on QuickGameBench](https://digestai.news/story/openai-s-live-video-agent-skydive-gpt-6-1-terra-scores-0-605-on-quickg) (1 source)
-5. [Developer boots macOS natively on non-Apple Arm systems with custom Metal driver](https://digestai.news/story/developer-boots-macos-natively-on-non-apple-arm-systems-with-custom-me) (1 source)
+1. [North Korean hackers used US AI tools to write malware, report says](https://digestai.news/story/north-korean-hackers-used-us-ai-tools-to-write-malware-report-says) (1 source)
+2. [German voice actors are divided over a new Netflix AI contract](https://digestai.news/story/german-voice-actors-are-divided-over-a-new-netflix-ai-contract) (1 source)
+3. [Bash is the only tool a coding agent needs, testing shows](https://digestai.news/story/bash-is-the-only-tool-a-coding-agent-needs-testing-shows) (1 source)
+4. [Inference Cooperative launches member-governed AI inference platform](https://digestai.news/story/inference-cooperative-launches-member-governed-ai-inference-platform) (1 source)
+5. [Google deleted post citing lower AI search click-throughs, recap says](https://digestai.news/story/google-deleted-post-citing-lower-ai-search-click-throughs-recap-says) (1 source)
 
 More: [AI at Work](https://digestai.news/work) · [Model releases](https://digestai.news/models) · [Funding](https://digestai.news/funding) · [Daily audio briefing](https://digestai.news/listen)
 <!-- today-in-ai:end -->
