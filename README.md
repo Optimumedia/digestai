@@ -5,15 +5,15 @@
 so you read each story once and can check it against the original reporting. Free, no account.
 
 <!-- today-in-ai:start -->
-## Today in AI, 26 December 2026
+## Today in AI, 27 December 2026
 
 The stories that matter today, each merged from every outlet that reported it. Read them with all their sources at **[digestai.news/today](https://digestai.news/today)**.
 
-1. [North Korean hackers used US AI tools to write malware, report says](https://digestai.news/story/north-korean-hackers-used-us-ai-tools-to-write-malware-report-says) (1 source)
-2. [German voice actors are divided over a new Netflix AI contract](https://digestai.news/story/german-voice-actors-are-divided-over-a-new-netflix-ai-contract) (1 source)
-3. [Bash is the only tool a coding agent needs, testing shows](https://digestai.news/story/bash-is-the-only-tool-a-coding-agent-needs-testing-shows) (1 source)
-4. [Inference Cooperative launches member-governed AI inference platform](https://digestai.news/story/inference-cooperative-launches-member-governed-ai-inference-platform) (1 source)
-5. [Google deleted post citing lower AI search click-throughs, recap says](https://digestai.news/story/google-deleted-post-citing-lower-ai-search-click-throughs-recap-says) (1 source)
+1. [Opinion: AI brings the end of software moats, old IDEs, and open source](https://digestai.news/story/opinion-ai-brings-the-end-of-software-moats-old-ides-and-open-source) (1 source)
+2. [OpenAI launches ChatGPT for Marketing plugin to connect campaign tools and data](https://digestai.news/story/openai-launches-chatgpt-for-marketing-plugin-to-connect-campaign-tools) (1 source)
+3. [Microsoft unveils GPT-Ada model for complex problem solving in Microsoft Foundry](https://digestai.news/story/microsoft-unveils-gpt-ada-model-for-complex-problem-solving-in-microso) (1 source)
+4. [Anthropic's internal Model 7 solves hard problems without visible reasoning](https://digestai.news/story/anthropic-s-internal-model-7-solves-hard-problems-without-visible-reas) (1 source)
+5. [Google replaces Gemini Gems with free Skills for all users](https://digestai.news/story/google-replaces-gemini-gems-with-free-skills-for-all-users) (1 source)
 
 More: [AI at Work](https://digestai.news/work) · [Model releases](https://digestai.news/models) · [Funding](https://digestai.news/funding) · [Daily audio briefing](https://digestai.news/listen)
 <!-- today-in-ai:end -->
