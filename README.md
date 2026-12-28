@@ -5,15 +5,15 @@
 so you read each story once and can check it against the original reporting. Free, no account.
 
 <!-- today-in-ai:start -->
-## Today in AI, 27 December 2026
+## Today in AI, 28 December 2026
 
 The stories that matter today, each merged from every outlet that reported it. Read them with all their sources at **[digestai.news/today](https://digestai.news/today)**.
 
-1. [Opinion: AI brings the end of software moats, old IDEs, and open source](https://digestai.news/story/opinion-ai-brings-the-end-of-software-moats-old-ides-and-open-source) (1 source)
-2. [OpenAI launches ChatGPT for Marketing plugin to connect campaign tools and data](https://digestai.news/story/openai-launches-chatgpt-for-marketing-plugin-to-connect-campaign-tools) (1 source)
-3. [Microsoft unveils GPT-Ada model for complex problem solving in Microsoft Foundry](https://digestai.news/story/microsoft-unveils-gpt-ada-model-for-complex-problem-solving-in-microso) (1 source)
-4. [Anthropic's internal Model 7 solves hard problems without visible reasoning](https://digestai.news/story/anthropic-s-internal-model-7-solves-hard-problems-without-visible-reas) (1 source)
-5. [Google replaces Gemini Gems with free Skills for all users](https://digestai.news/story/google-replaces-gemini-gems-with-free-skills-for-all-users) (1 source)
+1. [Anthropic engineer reportedly says Claude should be allowed to kill in some circumstances](https://digestai.news/story/anthropic-engineer-suggests-claude-should-be-allowed-to-kill-in-some) (3 sources)
+2. [Trump to let AI chip export bill become law despite Taiwan warning](https://digestai.news/story/trump-warns-republicans-that-chip-export-bill-could-make-attack-on-tai) (5 sources)
+3. [Singapore charges Megaspeed over $161.84 million in alleged Nvidia server proceeds](https://digestai.news/story/singapore-charges-megaspeed-in-nvidia-chip-scandal) (3 sources)
+4. [Google DeepMind restricts Gemini cryptanalysis to protect cryptography](https://digestai.news/story/gemini-adds-safeguards-to-prevent-misuse-for-breaking-cryptographic-sc) (13 sources)
+5. [OpenAI adds Intelligent UI system to ChatGPT for interactive answers](https://digestai.news/story/openai-adds-intelligent-ui-system-to-chatgpt-for-interactive-answers) (1 source)
 
 More: [AI at Work](https://digestai.news/work) · [Model releases](https://digestai.news/models) · [Funding](https://digestai.news/funding) · [Daily audio briefing](https://digestai.news/listen)
 <!-- today-in-ai:end -->
