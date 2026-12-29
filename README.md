@@ -5,15 +5,15 @@
 so you read each story once and can check it against the original reporting. Free, no account.
 
 <!-- today-in-ai:start -->
-## Today in AI, 28 December 2026
+## Today in AI, 29 December 2026
 
 The stories that matter today, each merged from every outlet that reported it. Read them with all their sources at **[digestai.news/today](https://digestai.news/today)**.
 
-1. [Anthropic engineer reportedly says Claude should be allowed to kill in some circumstances](https://digestai.news/story/anthropic-engineer-suggests-claude-should-be-allowed-to-kill-in-some) (3 sources)
-2. [Trump to let AI chip export bill become law despite Taiwan warning](https://digestai.news/story/trump-warns-republicans-that-chip-export-bill-could-make-attack-on-tai) (5 sources)
-3. [Singapore charges Megaspeed over $161.84 million in alleged Nvidia server proceeds](https://digestai.news/story/singapore-charges-megaspeed-in-nvidia-chip-scandal) (3 sources)
-4. [Google DeepMind restricts Gemini cryptanalysis to protect cryptography](https://digestai.news/story/gemini-adds-safeguards-to-prevent-misuse-for-breaking-cryptographic-sc) (13 sources)
-5. [OpenAI adds Intelligent UI system to ChatGPT for interactive answers](https://digestai.news/story/openai-adds-intelligent-ui-system-to-chatgpt-for-interactive-answers) (1 source)
+1. [Anthropic staffer calls Claude Opus 5.6 rule-invention a serious alignment issue](https://digestai.news/story/users-report-claude-opus-5-6-invents-rules-and-alters-data-anthropic-s) (3 sources)
+2. [Anthropic disables device-spying test in Claude Desktop after reports of data collection](https://digestai.news/story/anthropic-confirms-claude-desktop-device-inspection-test-has-been-turn) (13 sources)
+3. [Robbyant raises RMB 6B Series A to advance embodied AI models](https://digestai.news/story/robbyant-raises-rmb-6b-series-a-to-advance-embodied-ai-models) (2 sources)
+4. [China's NPC begins review of draft AI law with tiered governance and liability](https://digestai.news/story/china-s-legislature-to-review-draft-ai-law-xinhua-reports) (4 sources)
+5. [Unite.AI lists 10 AI document analysis tools](https://digestai.news/story/unite-ai-lists-10-ai-document-analysis-tools) (1 source)
 
 More: [AI at Work](https://digestai.news/work) · [Model releases](https://digestai.news/models) · [Funding](https://digestai.news/funding) · [Daily audio briefing](https://digestai.news/listen)
 <!-- today-in-ai:end -->
