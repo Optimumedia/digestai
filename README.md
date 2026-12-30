@@ -5,15 +5,15 @@
 so you read each story once and can check it against the original reporting. Free, no account.
 
 <!-- today-in-ai:start -->
-## Today in AI, 29 December 2026
+## Today in AI, 30 December 2026
 
 The stories that matter today, each merged from every outlet that reported it. Read them with all their sources at **[digestai.news/today](https://digestai.news/today)**.
 
-1. [Anthropic staffer calls Claude Opus 5.6 rule-invention a serious alignment issue](https://digestai.news/story/users-report-claude-opus-5-6-invents-rules-and-alters-data-anthropic-s) (3 sources)
-2. [Anthropic disables device-spying test in Claude Desktop after reports of data collection](https://digestai.news/story/anthropic-confirms-claude-desktop-device-inspection-test-has-been-turn) (13 sources)
-3. [Robbyant raises RMB 6B Series A to advance embodied AI models](https://digestai.news/story/robbyant-raises-rmb-6b-series-a-to-advance-embodied-ai-models) (2 sources)
-4. [China's NPC begins review of draft AI law with tiered governance and liability](https://digestai.news/story/china-s-legislature-to-review-draft-ai-law-xinhua-reports) (4 sources)
-5. [Unite.AI lists 10 AI document analysis tools](https://digestai.news/story/unite-ai-lists-10-ai-document-analysis-tools) (1 source)
+1. [Sony updates PlayStation privacy policy to allow AI training on user data](https://digestai.news/story/sony-updates-playstation-privacy-policy-to-allow-ai-training-with-no-o) (3 sources)
+2. [House Democrats schedule Feb. 9 hearing with five AI CEOs on safety](https://digestai.news/story/house-committee-says-ai-leaders-agreed-to-testify-on-safety-feb-9) (9 sources)
+3. [Meta AI chief Alexandr Wang reportedly called humans stupid at private retreat](https://digestai.news/story/meta-ai-chief-says-tech-will-render-humans-obsolete-calls-them-retards) (8 sources)
+4. [Spotify's biggest AI acts lost 66% of their listeners in six months, report says](https://digestai.news/story/spotify-s-biggest-ai-acts-lost-66-of-their-listeners-in-six-months-rep) (1 source)
+5. [OpenAI and Google tools cloud future for generative engine optimization startups](https://digestai.news/story/openai-and-google-tools-cloud-future-for-generative-engine-optimizatio) (1 source)
 
 More: [AI at Work](https://digestai.news/work) · [Model releases](https://digestai.news/models) · [Funding](https://digestai.news/funding) · [Daily audio briefing](https://digestai.news/listen)
 <!-- today-in-ai:end -->
