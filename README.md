@@ -5,15 +5,15 @@
 so you read each story once and can check it against the original reporting. Free, no account.
 
 <!-- today-in-ai:start -->
-## Today in AI, 30 December 2026
+## Today in AI, 31 December 2026
 
 The stories that matter today, each merged from every outlet that reported it. Read them with all their sources at **[digestai.news/today](https://digestai.news/today)**.
 
-1. [Sony updates PlayStation privacy policy to allow AI training on user data](https://digestai.news/story/sony-updates-playstation-privacy-policy-to-allow-ai-training-with-no-o) (3 sources)
-2. [House Democrats schedule Feb. 9 hearing with five AI CEOs on safety](https://digestai.news/story/house-committee-says-ai-leaders-agreed-to-testify-on-safety-feb-9) (9 sources)
-3. [Meta AI chief Alexandr Wang reportedly called humans stupid at private retreat](https://digestai.news/story/meta-ai-chief-says-tech-will-render-humans-obsolete-calls-them-retards) (8 sources)
-4. [Spotify's biggest AI acts lost 66% of their listeners in six months, report says](https://digestai.news/story/spotify-s-biggest-ai-acts-lost-66-of-their-listeners-in-six-months-rep) (1 source)
-5. [OpenAI and Google tools cloud future for generative engine optimization startups](https://digestai.news/story/openai-and-google-tools-cloud-future-for-generative-engine-optimizatio) (1 source)
+1. [Anthropic may accept slower model development to prioritize security, Amodei says](https://digestai.news/story/anthropic-may-accept-slower-model-development-to-prioritize-security-a) (5 sources)
+2. [NSA names four cryptographic algorithms vulnerable to AI-assisted discoveries, urges faster shift to post-quantum standards](https://digestai.news/story/nsa-identifies-cryptographic-algorithms-vulnerable-to-ai-assisted-atta) (3 sources)
+3. [SpaceX reportedly trained Grok on Claude outputs, causing stock dip](https://digestai.news/story/elon-musk-s-spacex-cut-off-from-anthropic-s-claude-over-misuse-claims) (17 sources)
+4. [No Claude license hits 25,000 GitHub stars in 10 days before updating](https://digestai.news/story/no-claude-license-hits-25-000-github-stars-in-10-days-before-updating) (1 source)
+5. [Synthesys releases free Pulse desktop app for AI video editing](https://digestai.news/story/synthesys-releases-free-pulse-desktop-app-for-ai-video-editing) (1 source)
 
 More: [AI at Work](https://digestai.news/work) · [Model releases](https://digestai.news/models) · [Funding](https://digestai.news/funding) · [Daily audio briefing](https://digestai.news/listen)
 <!-- today-in-ai:end -->
