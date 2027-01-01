@@ -5,15 +5,15 @@
 so you read each story once and can check it against the original reporting. Free, no account.
 
 <!-- today-in-ai:start -->
-## Today in AI, 31 December 2026
+## Today in AI, 1 January 2027
 
 The stories that matter today, each merged from every outlet that reported it. Read them with all their sources at **[digestai.news/today](https://digestai.news/today)**.
 
-1. [Anthropic may accept slower model development to prioritize security, Amodei says](https://digestai.news/story/anthropic-may-accept-slower-model-development-to-prioritize-security-a) (5 sources)
-2. [NSA names four cryptographic algorithms vulnerable to AI-assisted discoveries, urges faster shift to post-quantum standards](https://digestai.news/story/nsa-identifies-cryptographic-algorithms-vulnerable-to-ai-assisted-atta) (3 sources)
-3. [SpaceX reportedly trained Grok on Claude outputs, causing stock dip](https://digestai.news/story/elon-musk-s-spacex-cut-off-from-anthropic-s-claude-over-misuse-claims) (17 sources)
-4. [No Claude license hits 25,000 GitHub stars in 10 days before updating](https://digestai.news/story/no-claude-license-hits-25-000-github-stars-in-10-days-before-updating) (1 source)
-5. [Synthesys releases free Pulse desktop app for AI video editing](https://digestai.news/story/synthesys-releases-free-pulse-desktop-app-for-ai-video-editing) (1 source)
+1. [Mooth says ChatGPT Mac app sends uncommitted code despite privacy settings](https://digestai.news/story/openai-s-chatgpt-desktop-uploads-uncommitted-code-despite-disabled-pri) (2 sources)
+2. [River AI releases River-1-Base open-weight model with 2.66T parameters and 1M context](https://digestai.news/story/river-ai-releases-river-1-base-an-open-weight-model-with-2-66t-total-a) (3 sources)
+3. [SpaceX Super Intelligence launches Grok 5 beta with 50% API discount](https://digestai.news/story/spacex-launches-grok-5-beta-for-ultra-subscribers-and-invited-testers) (4 sources)
+4. [Anthropic faces proposed class action over Claude Desktop device checks](https://digestai.news/story/anthropic-faces-proposed-class-action-over-claude-desktop-device-check) (2 sources)
+5. [Small indie agencies are increasingly turning to AI agents for operations, report says](https://digestai.news/story/small-indie-agencies-are-increasingly-turning-to-ai-agents-for-operati) (1 source)
 
 More: [AI at Work](https://digestai.news/work) · [Model releases](https://digestai.news/models) · [Funding](https://digestai.news/funding) · [Daily audio briefing](https://digestai.news/listen)
 <!-- today-in-ai:end -->
