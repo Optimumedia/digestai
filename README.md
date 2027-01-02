@@ -5,15 +5,15 @@
 so you read each story once and can check it against the original reporting. Free, no account.
 
 <!-- today-in-ai:start -->
-## Today in AI, 1 January 2027
+## Today in AI, 2 January 2027
 
 The stories that matter today, each merged from every outlet that reported it. Read them with all their sources at **[digestai.news/today](https://digestai.news/today)**.
 
-1. [Mooth says ChatGPT Mac app sends uncommitted code despite privacy settings](https://digestai.news/story/openai-s-chatgpt-desktop-uploads-uncommitted-code-despite-disabled-pri) (2 sources)
-2. [River AI releases River-1-Base open-weight model with 2.66T parameters and 1M context](https://digestai.news/story/river-ai-releases-river-1-base-an-open-weight-model-with-2-66t-total-a) (3 sources)
-3. [SpaceX Super Intelligence launches Grok 5 beta with 50% API discount](https://digestai.news/story/spacex-launches-grok-5-beta-for-ultra-subscribers-and-invited-testers) (4 sources)
-4. [Anthropic faces proposed class action over Claude Desktop device checks](https://digestai.news/story/anthropic-faces-proposed-class-action-over-claude-desktop-device-check) (2 sources)
-5. [Small indie agencies are increasingly turning to AI agents for operations, report says](https://digestai.news/story/small-indie-agencies-are-increasingly-turning-to-ai-agents-for-operati) (1 source)
+1. [Anthropic limits zero data retention on Claude Opus 5.6, report says](https://digestai.news/story/newer-claude-models-build-user-tracking-more-willingly-in-test-study-f) (3 sources)
+2. [China proposes law to curb out-of-control AI models](https://digestai.news/story/china-proposes-law-to-curb-out-of-control-ai-models) (2 sources)
+3. [Plaud says a hacker may have accessed private recordings and conversations](https://digestai.news/story/plaud-says-unauthorized-actor-accessed-some-recordings-transcriptions) (2 sources)
+4. [Researchers introduce code-vad for streaming voice activity detection in 18 KiB of C99](https://digestai.news/story/researchers-introduce-code-vad-for-streaming-voice-activity-detection) (1 source)
+5. [Viant links its ad platform to ChatGPT and Claude for campaign management](https://digestai.news/story/viant-links-its-ad-platform-to-chatgpt-and-claude-for-campaign-managem) (1 source)
 
 More: [AI at Work](https://digestai.news/work) · [Model releases](https://digestai.news/models) · [Funding](https://digestai.news/funding) · [Daily audio briefing](https://digestai.news/listen)
 <!-- today-in-ai:end -->
